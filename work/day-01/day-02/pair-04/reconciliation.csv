@@ -1,2 +1,0 @@
-period,source,campaign,ga4_sessions,ga4_lead_events,leads_unique,leads_done,dashboard_sessions,dashboard_leads,match_status,hypothesis,next_check
-2026-12-01..2026-12-07,instagram,backend_guide,120,11,9,6,120,9,match,"Возможны повторные срабатывания generate_lead с тем же request_id или отправка события до подтверждения записи в Sheets; по агрегатам причина не доказана.","Сопоставить события generate_lead с журналом leads за тот же период и campaign; проверить повторяющиеся request_id и фактическое наличие каждой записи."
